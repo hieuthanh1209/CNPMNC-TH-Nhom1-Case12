@@ -1,4 +1,5 @@
 # 📘 E-TestHub - Online Examination Management System
+Link Notion của quản lý dự án: https://www.notion.so/2868773cef6780d1b2c6fcd62b10af31?v=d985a7c47e7e45cc928f68538de78d22
 
 ## 1. Giới thiệu  
 **E-TestHub** là hệ thống quản lý thi trắc nghiệm trực tuyến, cho phép:  
